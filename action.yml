@@ -1,0 +1,12 @@
+name: "Podcast Feed Generator"
+description: "Generate the podcast feed and push the updated feed to the main branch"
+author: "RahulDivyanja"
+
+inputs:
+  email:
+    description: "Email address used for the Git commit"
+    required: true
+
+runs:
+  using: "docker"
+  image: "Dockerfile"
