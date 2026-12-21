@@ -1,4 +1,4 @@
-title: "Podcast Title"
+title: "Podcast Title 1"
 subtitle: "Podcast subtitle"
 author: "Podcast Author"
 description: "Description of the podcast."
